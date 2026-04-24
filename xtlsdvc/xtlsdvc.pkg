@@ -1,0 +1,7 @@
+D 'xtlsdvc': Bias corrected LSDV dynamic panel data estimator Use xtlsdvc With STATA 19
+D
+F xtlsdvc.ado
+F xtlsdvc_1.ado
+F xtlsdvc_b.ado
+F xtlsdvc_p.ado
+F xtlsdvc.hlp
