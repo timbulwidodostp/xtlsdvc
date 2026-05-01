@@ -1,6 +1,8 @@
 # xtlsdvc
 Bias corrected LSDV dynamic panel data estimator Use xtlsdvc With STATA 19
 
+https://www.youtube.com/watch?v=dDfONoupwuQ
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
